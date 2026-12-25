@@ -1,0 +1,40 @@
+{
+  "name": "storybridge-sales-review",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "scripts": {
+    "dev": "npm run demo",
+    "start": "node server/index.ts",
+    "admin": "node server/admin.ts",
+    "demo": "npm run build && node server/seed.ts",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test tests/*.test.ts",
+    "format": "prettier --write src shared server tests index.html",
+    "check": "prettier --check src shared server tests index.html && npm run build && npm test"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "lucide-react": "^1.96.0",
+    "multer": "^2.5.0",
+    "pdf-lib": "^1.17.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.6"
+  }
+}
